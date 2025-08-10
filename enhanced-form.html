@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<header>
+    <h1>Dream Destinations Travel Booking</h1>
+    <p>Book your next adventure with us! We are excited to see you!</p>
+</header>
+
+<main>
+    <section>
+        <h2>Popular Packages</h2>
+        <table border="1"> 
+            <thead>
+                <tr>
+                    <th>Destination</th>
+                    <th>Duration</th>
+                    <th>Price</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Paris, France</td>
+                    <td>7 Days</td>
+                    <td>$1,500</td>
+                </tr>
+                <tr>
+                    <td>Tokyo, Japan</td>
+                    <td>10 Days</td>
+                    <td>$2,300</td>
+                </tr>
+                <tr>
+                    <td>Sydney, Australia</td>
+                    <td>8 Days</td>
+                    <td>$2,000</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section>
+        <h2>What's Included</h2>
+        <ul>
+            <li>Round-trip flights</li>
+            <li>4-star hotel accommodations</li>
+            <li>Daily meals
+                 <ol>
+                    <li>Breakfast</li>
+                    <li>Lunch</li>
+                    <li>Dinner</li>
+                </ol>
+            </li>
+            <li>City tours</li>
+            <li>Guided tours</li>
+            <li>24/7 customer support</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Book Your Trip</h2>
+        <form action="#" method="post">
+            <label for="name">Full Name:</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="email">Email Address:</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" required autocomplete="email">
+
+            <label for="departure">Departure Date:</label>
+            <input type="date" id="departure" name="departure" required>
+
+            <label for="return">Return Date:</label>
+            <input type="date" id="return" name="return" required>
+
+            <label for="destination">Select Destination:</label>
+            <select id="destination" name="destination" required>
+                <option value="">-- Choose a Destination --</option>
+                <option value="paris">Paris, France</option>
+                <option value="tokyo">Tokyo, Japan</option>
+                <option value="sydney">Sydney, Australia</option>
+            </select>
+
+            <fieldset>
+                <legend>Travel Class</legend>
+                <label><input type="radio" name="class" value="economy" required> Economy</label>
+                <label><input type="radio" name="class" value="business"> Business</label>
+                <label><input type="radio" name="class" value="first"> First Class</label>
+            </fieldset>
+
+            <label for="travelers">Number of Travelers:</label>
+            <input type="number" id="travelers" name="travelers" min="1" max="10" value="1" required>
+
+            <label for="booking-id">Booking Reference:</label>
+            <input type="text" id="booking-id" name="booking-id" value="TRVL2025" readonly>
+
+            <button type="submit">Submit Booking</button>
+        </form>
+    </section>
+</main>
+
+<footer>
+    <p>Contact us at info@dreamdestinations.com | &copy; All rights reserved. 2025 Dream Destinations</p>
+</footer>
+
+</body>
+</html>
+     
+       
